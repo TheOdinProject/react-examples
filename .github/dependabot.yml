@@ -12,5 +12,3 @@ updates:
     allow:
       - dependency-name: "react"
       - dependency-name: "react-dom"
-      - dependency-name: "vite"
-      - dependency-name: "@vitejs/plugin-react"
